@@ -44,3 +44,7 @@ reload the shell and the completion should work.
 # Bash
 
 TODO
+
+# Fish
+
+TODO
