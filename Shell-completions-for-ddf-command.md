@@ -29,7 +29,7 @@ _ddf() {
   )
   if (( CURRENT == 2 )); then
     _describe -t commands 'commands' commands
-  else;
+  else
     _path_files
   fi
 
