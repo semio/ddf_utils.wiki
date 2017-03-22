@@ -1,6 +1,6 @@
 # Zsh
 
-Firstly we need to enable completion in Zsh. For example if we are going to put the completion file in `~/.zsh-completions`, we should add following lines to `~/.zshrc`:
+We need to enable completion in Zsh if it's not done yet. For example if we are going to put the completion file in `~/.zsh-completions`, we should add following lines to `~/.zshrc`:
 
 ```zsh
 # folder of autocomplete functions
