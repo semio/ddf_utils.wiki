@@ -2,7 +2,7 @@
 
 Firstly we need to enable completion in Zsh. For example if we are going to put the completion file in `~/.zsh-completions`, we should add following lines to `~/.zshrc`:
 
-```
+```zsh
 # folder of autocomplete functions
 fpath=($HOME/.zsh-completions $fpath)
 
@@ -13,7 +13,7 @@ compinit
 
 Then create a file `~/.zsh-completions/_ddf`, append following lines:
 
-```
+```zsh
 #compdef ddf
 _ddf() {
   local -a commands
